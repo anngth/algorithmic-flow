@@ -1,73 +1,148 @@
-# Welcome to your Lovable project
+# Algorithmic Flow
 
-## Project info
+## Prompt: **“The Magnetic Grid” – A Hypnotic Algorithmic Portfolio**
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+**Goal**
+Build a single-page personal portfolio that feels **purely algorithmic** — no images, no illustrations, no flashy colors.
+The entire experience is driven by **mathematics, motion, and interaction**, designed for people who love algorithms and systems thinking.
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+### Core Concept
 
-**Use Lovable**
+The website background is a **dense, perfectly aligned grid** made of hundreds (or thousands) of tiny elements:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+* Either short horizontal dashes `—` or minimal dots `.`
+* Even spacing, strict geometry, visually calm at rest
 
-Changes made via Lovable will be committed automatically to this repo.
+All **content (text)** floats above this grid, remaining readable while the grid acts as a living, reactive system.
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Interactive Behaviors (Key Feature)
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+#### 1. Magnetic Cursor Field
 
-Follow these steps:
+* As the user moves the mouse, all grid elements within a certain radius **rotate and align toward the cursor**.
+* Each dash behaves like a tiny iron filing being attracted by a magnet.
+* Rotation angle is calculated using **`atan2`** for precise vector-based direction.
+* The effect should feel smooth, subtle, and physically believable.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+#### 2. Click Shockwave
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+* On mouse click, emit a **radial impulse** from the cursor position.
+* Grid elements briefly:
 
-# Step 3: Install the necessary dependencies.
-npm i
+  * Spin or oscillate
+  * Break alignment
+  * Then slowly settle back into their original orientation
+* The motion should resemble a **wave of energy propagating through a field**.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+#### 3. Morphing Grid (Projects Section)
+
+* When scrolling into the **“Projects”** section:
+
+  * Grid elements animate and reposition themselves
+  * They **reassemble into meaningful shapes**, such as:
+
+    * A logo
+    * The project name
+    * Large typographic letters
+* After the animation, the grid smoothly returns to its default state.
+
+---
+
+### Visual Tone
+
+* Ultra-minimal
+* High-tech
+* Hypnotic
+* Feels like watching a **live mathematical simulation**
+
+No gradients, no illustrations — just structure, motion, and logic.
+
+---
+
+### Technology Preferences
+
+* Vanilla JavaScript (preferred)
+* Angle calculations using vector math (`atan2`)
+* Canvas API **or** DOM-based grid with transform animations
+* Focus on performance and smooth motion (requestAnimationFrame)
+
+---
+
+## Variant: **“The ASCII Ripple” – Code as Matter**
+
+A thematic variation using **programming symbols instead of abstract shapes**.
+
+---
+
+### Visual Style
+
+* Background: pure black
+* Foreground: dimmed gray ASCII characters
+  Example character set:
+
+```
++, <, >, /, \, 0, 1, {, }, [, ], =
 ```
 
-**Edit a file directly in GitHub**
+* Perfect grid alignment, terminal-like precision
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+### Interaction Mechanics
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+#### 1. Cursor Ripple
 
-## What technologies are used for this project?
+* When hovering:
 
-This project is built with:
+  * Characters do **not rotate**
+  * Instead, they:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+    * Increase brightness
+    * Become bold or glow
+    * Shift to a **neon green / cyan highlight**
+* The highlight propagates outward as a **ripple wave**, like water disturbed by a drop.
 
-## How can I deploy this project?
+#### 2. Decoding Effect
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+* When scrolling to a project title:
 
-## Can I connect a custom domain to my Lovable project?
+  * Random ASCII characters in that area **rearrange and “decode”**
+  * They morph into readable text (e.g., project names or tech keywords)
+* Example:
 
-Yes, you can!
+```
+10</>1  →  R E A C T
+```
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+---
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+### Emotional Impact
+
+* Feels like a **Matrix / hacker interface**
+* Cold, precise, intelligent
+* Makes the visitor feel like they’re observing a **live system**, not a static website
+
+This project was built with [Lovable](https://lovable.dev).
+
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/d46fbb2c-e25f-400d-aa22-872cd619ccfb).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+
+```sh
+git clone <this-repository-url>
+cd <repository-name>
+npm i
+npm run dev
+```
